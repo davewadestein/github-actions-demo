@@ -1,0 +1,11 @@
+name: Manual Workflow Run
+
+on:
+  workflow_dispatch: # This line enables the Run workflow button
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello World
+        run: echo "Workflow triggered manually!"
